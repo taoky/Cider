@@ -3,7 +3,7 @@ import { app, BrowserWindow as bw, ipcMain, ShareMenu, shell, screen, dialog, na
 import * as windowStateKeeper from "electron-window-state";
 import * as express from "express";
 import * as getPort from "get-port";
-import { search } from "youtube-search-without-api-key";
+import { searchYouTube } from "../providers/youtube";
 import { existsSync, rmSync, mkdirSync, readdirSync, readFileSync, writeFileSync, statSync, unlinkSync, rmdirSync, lstatSync } from "fs";
 import { Stream } from "stream";
 import { networkInterfaces } from "os";
@@ -1085,8 +1085,7 @@ export class BrowserWindow {
     });
 
     ipcMain.handle("getYTLyrics", async (_event, track, artist) => {
-      const u = track + " " + artist + " official video";
-      return await search(u);
+      return await searchYouTube(track, artist);
     });
 
     ipcMain.on("close", (_event) => {

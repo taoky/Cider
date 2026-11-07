@@ -28,8 +28,8 @@
   },
   "dependencies": {
     "@electron/notarize": "^1.2.4",
-    "@modelcontextprotocol/sdk": "1.32.1",
-    "adm-zip": "^0.6.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "adm-zip": "^0.6.1",
     "ajv": "8.20.0",
     "castv2-client": "^1.2.0",
     "chokidar": "^3.6.0",
@@ -39,13 +39,13 @@
     "electron-log": "^4.4.8",
     "electron-store": "^8.2.0",
     "electron-window-state": "^5.0.3",
-    "express": "^4.22.2",
+    "express": "^4.22.3",
     "get-port": "5.1.1",
-    "jimp": "^1.6.0",
+    "jimp": "^1.6.1",
     "lastfmapi": "^0.1.1",
     "mdns-js": "github:ciderapp/node-mdns-js",
     "mpris-service": "^2.1.2",
-    "music-metadata": "11.15.0",
+    "music-metadata": "11.16.1",
     "node-airtunes2": "^2.5.0",
     "node-ssdp": "^4.0.1",
     "qrcode": "^1.5.4",
@@ -55,7 +55,7 @@
     "wallpaper": "5.0.1",
     "ws": "^8.21.3",
     "xml2js": "^0.6.2",
-    "youtube-search-without-api-key": "^1.1.0"
+    "youtubei.js": "18.3.0"
   },
   "devDependencies": {
     "@types/adm-zip": "^0.5.7",
@@ -66,10 +66,10 @@
     "@types/qrcode-terminal": "^0.12.2",
     "@types/ws": "^8.18.1",
     "electron": "github:castlabs/electron-releases#v45.2.1+wvcus",
-    "electron-builder": "26.2.0",
+    "electron-builder": "26.18.0",
     "electron-builder-notarize-pkg": "^1.2.0",
     "less": "^4.5.1",
-    "node-gyp": "^10.3.1",
+    "node-gyp": "^12.4.0",
     "prettier": "2.8.8",
     "typescript": "^5.9.3",
     "vue-devtools": "^5.1.4"
@@ -100,7 +100,7 @@
     "electronVersion": "45.2.1",
     "electronDownload": {
       "version": "45.2.1+wvcus",
-      "mirror": "https://github.com/castlabs/electron-releases/releases/download/v"
+      "mirror": "https://github.com/castlabs/electron-releases/releases/download/"
     },
     "appId": "sh.cider.Cider",
     "productName": "Cider",
@@ -222,10 +222,6 @@
       "dns-js": "https://codeload.github.com/ciderapp/node-dns-js/tar.gz/212b6c903db40bcd501af741e51cd20d676acbc9",
       "prebuild-install@github:ciderapp/prebuild-install": "https://codeload.github.com/ciderapp/prebuild-install/tar.gz/a305d02ccffa94de8863c0b3328b98dc6d3a4ef2",
       "bn.js@4.12.2": "4.12.3",
-      "brace-expansion@2.0.2": "2.1.4",
-      "brace-expansion@5.0.5": "5.0.9",
-      "fast-uri@3.1.0": "3.1.6",
-      "ip-address@10.1.0": "10.3.1",
       "lodash@4.17.23": "4.18.0",
       "minimatch@5.1.6": "5.1.8",
       "path-to-regexp@0.1.12": "0.1.13",
@@ -233,12 +229,28 @@
       "picomatch@4.0.3": "4.0.4",
       "protobufjs@6.11.4": "7.6.5",
       "protobufjs@7.6.3": "7.6.5",
-      "qs@6.14.2": "6.16.0",
-      "qs@6.15.3": "6.16.0",
       "tar@7.5.9": "7.5.21",
       "underscore@1.13.7": "1.13.8",
       "ws@7.5.10": "7.5.11",
-      "xml2js@0.4.23": "0.6.2"
+      "xml2js@0.4.23": "0.6.2",
+      "brace-expansion@1": "1.1.21",
+      "brace-expansion@2": "2.1.7",
+      "brace-expansion@5": "5.0.12",
+      "fast-uri@3": "3.1.9",
+      "ip-address@10": "10.7.4",
+      "qs@6": "6.16.1",
+      "minimatch@3": "3.1.4",
+      "minimatch@>=7 <11.0.1": "11.0.1",
+      "glob@>=9 <14.0.2": "14.0.2",
+      "@xmldom/xmldom@0.8": "0.8.15",
+      "tmp@0.2": "0.2.7",
+      "form-data@4": "4.0.6",
+      "js-yaml@4": "4.3.2",
+      "undici@7": "7.30.1",
+      "proxy-addr@2": "2.0.8",
+      "body-parser@1": "1.20.9",
+      "body-parser@2": "2.4.0",
+      "@modelcontextprotocol/sdk>zod": "4.6.7"
     }
   }
 }
