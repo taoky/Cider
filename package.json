@@ -21,10 +21,7 @@
     "dist:win": "pnpm run build && electron-builder --win --publish=never",
     "dist:linux": "pnpm run build && electron-builder --linux --publish=never",
     "dist:universalNotWorking": "pnpm run build && electron-builder --mac --universal --publish:never",
-    "winget": "pnpm run build && electron-builder --win -c winget.json",
     "msft": "pnpm run build && electron-builder -c msft-package.json",
-    "mstest": "pnpm run build && electron-builder -c msft-test.json",
-    "steamdeck": "pnpm run build && electron-builder --linux -c steam-deck.json",
     "format:check": "npx prettier --check \"src/**/*.{js,json,ts,less}\"",
     "format:write": "npx prettier --write \"src/**/*.{js,json,ts,less}\"",
     "flatpak-install": "flatpak-builder --user --install --force-clean .flatpak flatpak/sh.cider.Cider.yml"
@@ -68,7 +65,7 @@
     "@types/node": "^20.19.33",
     "@types/qrcode-terminal": "^0.12.2",
     "@types/ws": "^8.18.1",
-    "electron": "github:castlabs/electron-releases#v44.5.1+wvcus",
+    "electron": "github:castlabs/electron-releases#v45.2.1+wvcus",
     "electron-builder": "26.2.0",
     "electron-builder-notarize-pkg": "^1.2.0",
     "less": "^4.5.1",
@@ -100,9 +97,9 @@
     }
   ],
   "build": {
-    "electronVersion": "44.5.1",
+    "electronVersion": "45.2.1",
     "electronDownload": {
-      "version": "44.5.1+wvcus",
+      "version": "45.2.1+wvcus",
       "mirror": "https://github.com/castlabs/electron-releases/releases/download/v"
     },
     "appId": "sh.cider.Cider",
